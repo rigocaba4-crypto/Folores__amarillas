@@ -1,0 +1,53 @@
+:root {
+  --amarillo: #FFD84D;
+  --fondo-mary: linear-gradient(135deg, #fffbe6, #ffe066);
+}
+
+body {
+  margin: 0;
+  background: #fffdf0;
+  overflow: hidden;
+}
+
+/* Tarjeta */
+.Mary_Flores {
+  position: relative;
+  width: 90%;
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 30px;
+  background: var(--fondo-mary);
+  border-radius: 25px;
+  text-align: center;
+  font-size: 1.9rem;
+  font-family: Georgia, cursive;
+  box-shadow: 0 12px 30px rgba(255, 216, 77, 0.5);
+  z-index: 2;
+}
+
+/* Flores lluvia */
+.lluvia-flor {
+  position: fixed;
+  top: -10%;
+  font-size: 2rem;
+  animation: caer linear infinite;
+  opacity: 0.85;
+  z-index: 1;
+}
+
+.lluvia-flor:nth-child(1) { left: 10%; animation-duration: 6s; }
+.lluvia-flor:nth-child(2) { left: 25%; animation-duration: 8s; }
+.lluvia-flor:nth-child(3) { left: 40%; animation-duration: 7s; }
+.lluvia-flor:nth-child(4) { left: 60%; animation-duration: 9s; }
+.lluvia-flor:nth-child(5) { left: 75%; animation-duration: 6.5s; }
+.lluvia-flor:nth-child(6) { left: 90%; animation-duration: 8.5s; }
+
+/* Animación de caída */
+@keyframes caer {
+  0% {
+    transform: translateY(0) rotate(0deg);
+  }
+  100% {
+    transform: translateY(110vh) rotate(360deg);
+  }
+}
